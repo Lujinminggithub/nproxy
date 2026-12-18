@@ -1,0 +1,10 @@
+.tools/
+__pycache__/
+*.pyc
+tests/test_token_bucket
+tests/test_token_bucket.exe
+tests/test_config
+tests/test_config.exe
+repo-sync.tgz
+tests/*.exe
+/nproxy
